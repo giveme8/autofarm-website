@@ -27,6 +27,9 @@ export const metadata: Metadata = {
   title: "Auto Farm | Code Your Harvest",
   description:
     "Auto Farm is a programmable farming simulator where you master JavaScript to automate crops, solve puzzles, and build a thriving farm.",
+  icons: {
+    icon: "/logo.svg",
+  },
 };
 
 export default function RootLayout({

@@ -106,9 +106,14 @@ export default function Home() {
         <header className="relative z-10">
           <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-6 sm:px-10">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[var(--border)] bg-[var(--card)]">
-                <Terminal className="h-5 w-5 text-[var(--primary)]" />
-              </div>
+              <Image
+                src="/logo.svg"
+                alt="Auto Farm logo"
+                width={44}
+                height={44}
+                className="h-11 w-11"
+                priority
+              />
               <div>
                 <p className="text-base font-semibold text-white">Auto Farm</p>
                 <p className="text-xs uppercase tracking-[0.3em] text-[var(--muted)]">
@@ -129,6 +134,15 @@ export default function Home() {
             </nav>
             <div className="hidden items-center gap-3 md:flex">
               <a
+                className="inline-flex items-center gap-2 rounded-full bg-[var(--primary)] px-4 py-2 text-sm font-semibold text-[#06110b] shadow-[0_12px_30px_rgba(46,160,67,0.25)] transition hover:bg-[var(--primary-bright)]"
+                href="https://autofarm-play.giveme8.com"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Play Web
+                <ExternalLink className="h-4 w-4" />
+              </a>
+              <a
                 className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] px-4 py-2 text-sm font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
                 href="https://store.steampowered.com/"
                 target="_blank"
@@ -141,11 +155,11 @@ export default function Home() {
             <div className="flex items-center gap-2 md:hidden">
               <a
                 className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] px-3 py-2 text-xs font-semibold text-[var(--foreground)]"
-                href="https://store.steampowered.com/"
+                href="https://autofarm-play.giveme8.com"
                 target="_blank"
                 rel="noreferrer"
               >
-                Steam
+                Play Web
                 <ExternalLink className="h-4 w-4" />
               </a>
             </div>
@@ -173,6 +187,15 @@ export default function Home() {
                 <div className="flex flex-col gap-3 sm:flex-row">
                   <a
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--primary)] px-6 py-3 text-sm font-semibold text-[#06110b] shadow-[0_16px_40px_rgba(46,160,67,0.35)] transition hover:bg-[var(--primary-bright)]"
+                    href="https://autofarm-play.giveme8.com"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Play the Web Version
+                    <ExternalLink className="h-4 w-4" />
+                  </a>
+                  <a
+                    className="inline-flex items-center justify-center gap-2 rounded-full border border-[var(--border)] px-6 py-3 text-sm font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
                     href="https://store.steampowered.com/"
                     target="_blank"
                     rel="noreferrer"
@@ -383,9 +406,13 @@ export default function Home() {
         <footer className="relative z-10 border-t border-[var(--border)]">
           <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-6 py-10 text-sm text-[var(--muted)] sm:px-10 md:flex-row md:items-center md:justify-between">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-2xl border border-[var(--border)] bg-[var(--card)]">
-                <Terminal className="h-4 w-4 text-[var(--primary)]" />
-              </div>
+              <Image
+                src="/logo.svg"
+                alt="Auto Farm logo"
+                width={40}
+                height={40}
+                className="h-10 w-10"
+              />
               <div>
                 <p className="text-sm font-semibold text-white">Auto Farm</p>
                 <p className="text-xs uppercase tracking-[0.3em] text-[var(--muted)]">
@@ -399,6 +426,14 @@ export default function Home() {
               </a>
               <a className="transition hover:text-white" href="#gallery">
                 Gallery
+              </a>
+              <a
+                className="transition hover:text-white"
+                href="https://autofarm-play.giveme8.com"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Web Play
               </a>
               <a
                 className="transition hover:text-white"
