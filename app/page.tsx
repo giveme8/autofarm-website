@@ -85,15 +85,15 @@ const galleryItems = [
   },
 ];
 
-const codeSample = `const farm = new AutoFarm();
+const codeSample = `changeCharacter("dino");
+till();
+plant("土豆");
+delay(5000);
+if (canHarvest()) harvest();
 
-farm.onTick(() => {
-  if (field.needsWater()) {
-    drones.deploy("sprinkler");
-  }
-
-  merge.pumpkins();
-});`;
+move("right");
+till();
+plant("南瓜");`;
 
 export default function Home() {
   return (
@@ -224,7 +224,7 @@ export default function Home() {
                 <div className="pointer-events-none absolute -inset-6 rounded-[36px] bg-[radial-gradient(circle_at_top,_rgba(121,192,255,0.2),_transparent_60%)] blur-3xl" />
                 <div className="relative rounded-[28px] border border-[var(--border)] bg-[var(--card)] p-4 shadow-[0_25px_80px_var(--shadow)]">
                   <div className="flex items-center justify-between text-xs text-[var(--muted)]">
-                    <span>farm.loop.ts</span>
+                    <span>Live Script</span>
                     <span className="rounded-full bg-[rgba(46,160,67,0.18)] px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.25em] text-[var(--primary-bright)]">
                       running
                     </span>
