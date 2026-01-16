@@ -87,13 +87,13 @@ const galleryItems = [
 
 const codeSample = `changeCharacter("dino");
 till();
-plant("土豆");
+plant("potato");
 delay(5000);
 if (canHarvest()) harvest();
 
 move("right");
 till();
-plant("南瓜");`;
+plant("pumpkin");`;
 
 export default function Home() {
   return (
